@@ -41,9 +41,13 @@ app.state.limiter = limiter
 app.add_exception_handler(RateLimitExceeded, _rate_limit_exceeded_handler)
 
 # CORS
+# CORS
+frontend_origin = settings.frontend_url.rstrip("/") if settings.frontend_url else None
+allowed_origins = [o for o in [frontend_origin, "http://localhost:3000", "http://localhost:3001"] if o]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[settings.frontend_url, "http://localhost:3000", "http://localhost:3001"],
+    allow_origins=allowed_origins,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
