@@ -1,0 +1,91 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# Frontend-specific ignores
+/frontend/node_modules/
+/frontend/.next/
+/frontend/out/
+/frontend/.vercel/
+/frontend/dist/
+/frontend/build/
+/frontend/.parcel-cache/
+/frontend/.cache/
+/frontend/.env
+/frontend/.env.local
+/frontend/.env.*.local
+/frontend/npm-debug.log*
+/frontend/yarn-debug.log*
+/frontend/yarn-error.log*
+/frontend/pnpm-debug.log*
+/frontend/.pnp*
+/frontend/.turbo/
+/frontend/.idea/
+/frontend/.vscode/
+
+# Backend-specific (Python) ignores
+/backend/__pycache__/
+/backend/*.py[cod]
+/backend/*.so
+/backend/*.egg-info/
+/backend/build/
+/backend/dist/
+/backend/eggs/
+/backend/lib/
+/backend/lib64/
+/backend/.Python
+/backend/bin/
+/backend/venv/
+/backend/.venv/
+/backend/env/
+/backend/.env
+/backend/.env.*
+/backend/.pytest_cache/
+/backend/.mypy_cache/
+/backend/.cache/
+/backend/.coverage
+/backend.coverage
+/backend.coverage.*
+/backend/*.log
+/backend/*.sqlite3
+/backend/*.db
+/backend/.idea/
+/backend/.vscode/
