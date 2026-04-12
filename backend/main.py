@@ -2,6 +2,7 @@
 Main FastAPI application entry point.
 """
 from fastapi import FastAPI, Request
+import re
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from slowapi import _rate_limit_exceeded_handler
@@ -52,6 +53,22 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+
+@app.middleware("http")
+async def normalize_path_middleware(request: Request, call_next):
+    """Collapse repeated slashes in the request path to a single slash.
+
+    This helps when the frontend composes URLs with a trailing slash plus
+    a leading slash on the path (e.g. `https://...//api/...`) which can
+    result in 404s on some deployments or proxies.
+    """
+    path = request.scope.get("path", "")
+    new_path = re.sub(r"/{2,}", "/", path)
+    if new_path != path:
+        request.scope["path"] = new_path
+        request.scope["raw_path"] = new_path.encode("utf-8")
+    return await call_next(request)
 
 # Include routers
 app.include_router(documents.router)
