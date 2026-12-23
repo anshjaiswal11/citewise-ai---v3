@@ -1,5 +1,14 @@
-# CiteWise AI — AI Study Companion
+# CiteWise AI — RAG Study Companion (Backend)
 
+> **For recruiters:** Upload study PDFs/PPTs and get grounded answers with citations, flashcards, and MCQs. This repo is the FastAPI backend; the Next.js frontend lives at [anshjaiswal11/frontend](https://github.com/anshjaiswal11/frontend).
+
+**Problem:** Students waste time searching long notes, and generic chatbots hallucinate answers not tied to their material.
+**What I built:** Full RAG pipeline — document ingestion, concept-aware chunking, embeddings, retrieval, grounded responses with source backing, doubt solving, flashcards/MCQs, and student analytics APIs.
+**Stack:** Python · FastAPI · Supabase/PostgreSQL · Groq LLM · Sentence Transformers · Next.js/TypeScript (frontend repo)
+**Run it:** `pip install -r backend/requirements.txt` then `uvicorn backend.main:app --reload --port 8000` — see *Quick Start* below. API docs at `http://localhost:8000/docs`.
+**Author:** Ansh Jaiswal — Software Developer Intern @ AetherNova, B.Tech CSE 2027, LPU · [LinkedIn](https://www.linkedin.com/in/anshjais)
+
+---
 ![CI](https://img.shields.io/badge/build-passing-brightgreen) ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
 CiteWise AI is a production-ready, FastAPI-based study assistant that transforms uploaded study materials (PDFs, PPTs) into context-aware learning experiences. It provides a full RAG pipeline: document ingestion, concept-aware chunking, embedding generation, retrieval, and grounded AI responses — plus study aids like flashcards and MCQs, and student analytics.
