@@ -1,5 +1,9 @@
 # CiteWise AI — RAG Study Companion (Backend)
 
+**LPU study tutor** matches student questions to worked lessons across 19 courses. See the [local model and deployment guide](LPU_TUTOR.md).
+
+**Exam Trends** adds course-specific revision priorities, paper references and an offline LoRA question writer. See the [training and deployment guide](EXAM_TRENDS.md).
+
 > **For recruiters:** Upload study PDFs/PPTs and get grounded answers with citations, flashcards, and MCQs. This repo is the FastAPI backend; the Next.js frontend lives at [anshjaiswal11/frontend](https://github.com/anshjaiswal11/frontend).
 
 **Problem:** Students waste time searching long notes, and generic chatbots hallucinate answers not tied to their material.

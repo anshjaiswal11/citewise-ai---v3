@@ -1,0 +1,515 @@
+[
+  {
+    "course": "CHE110",
+    "title": "Environmental studies",
+    "topics": [
+      {
+        "topic": "Food chains",
+        "lesson": "A food chain traces energy from producers to consumers. Only a fraction of energy transfers to the next trophic level.",
+        "question": "Grass stores 20,000 J. Assuming 10% transfer per step, how much reaches a hawk through grass → rabbit → hawk?",
+        "answer": "Rabbits receive 2,000 J. A further 10% reaches the hawk, giving 200 J. The transfer rate is an assumption for this exercise.",
+        "source": "Undated paper scan · 1"
+      },
+      {
+        "topic": "Air pollution",
+        "lesson": "An air quality index translates measured pollutant levels into a scale for communicating air quality. Its interpretation depends on the reporting standard.",
+        "question": "Two cities have the same AQI. Must they have the same concentration of every pollutant?",
+        "answer": "No. Different pollutants and concentrations can produce the same overall index. Compare pollutant-specific readings, reporting periods and the standard used.",
+        "source": "Undated paper scan · 2"
+      },
+      {
+        "topic": "Biodiversity",
+        "lesson": "Biodiversity includes differences within species, between species and across ecosystems.",
+        "question": "Classify three examples of diversity: rice varieties, birds and mammals in a park, and a landscape containing forests and wetlands.",
+        "answer": "Rice varieties illustrate genetic diversity within a species. The range of animals illustrates species diversity. Forests and wetlands illustrate ecosystem diversity.",
+        "source": "Undated paper scan · 3"
+      }
+    ]
+  },
+  {
+    "course": "CSE202",
+    "title": "Object-oriented programming",
+    "topics": [
+      {
+        "topic": "Constructors",
+        "lesson": "A constructor initialises a new object. In C++, data members initialise in the order they are declared in the class.",
+        "question": "A class declares int a before int b. Its constructor lists b(2), a(1). Which member initialises first?",
+        "answer": "a initialises first because it is declared first. The order in the initialiser list does not change the declaration order.",
+        "source": "CSE202 Sample Paper Set B · p. 4"
+      },
+      {
+        "topic": "Virtual functions",
+        "lesson": "A virtual member function allows a call through a base pointer or reference to dispatch to an override in the actual object.",
+        "question": "Base has virtual void show(). Derived overrides it. A Base pointer points to a Derived object. Which show runs on p->show()?",
+        "answer": "Derived::show runs. The pointer’s static type is Base*, but virtual dispatch uses the object’s dynamic type, Derived.",
+        "source": "CSE202 Sample Paper Set C · p. 6"
+      },
+      {
+        "topic": "Operator overloading",
+        "lesson": "Operator overloading gives an existing operator a meaning for a user-defined type while preserving its precedence and number of operands.",
+        "question": "For a two-dimensional Vector, how should operator+ combine (2, 3) and (4, −1) without changing either input?",
+        "answer": "Return a new Vector whose coordinates are the component sums, (6, 2). A const member function taking the other vector by const reference can do this without mutating the operands.",
+        "source": "CSE202 Sample Paper Set B · p. 7"
+      }
+    ]
+  },
+  {
+    "course": "CSE306",
+    "title": "Data communication and networks",
+    "topics": [
+      {
+        "topic": "Pulse code modulation",
+        "lesson": "Pulse code modulation samples an analogue signal at intervals, maps sample amplitudes to discrete levels, then encodes the level indices as bits.",
+        "question": "A mono signal is sampled 8,000 times per second with 8 bits per sample. Find the raw bit rate.",
+        "answer": "Multiply samples per second by bits per sample. The result is 64,000 bits per second, or 64 kb/s, excluding overhead.",
+        "source": "Unit2(CSE306) · p. 3"
+      },
+      {
+        "topic": "Framing",
+        "lesson": "Framing lets a receiver identify the start and end of a data-link unit. Bit stuffing keeps payload data from imitating a delimiter.",
+        "question": "A protocol inserts a zero after five consecutive ones in the payload. How is 111111 transmitted?",
+        "answer": "After the first five ones, insert a zero and send the final one. The transmitted sequence is 1111101. The receiver removes the stuffed zero.",
+        "source": "Unit3(CSE306) · p. 2"
+      },
+      {
+        "topic": "Subnet masks",
+        "lesson": "In IPv4, the prefix length fixes the network bits. The remaining bits determine the size of the address block.",
+        "question": "How many total addresses and conventional usable host addresses are in an IPv4 /26 subnet?",
+        "answer": "There are 32 − 26 = 6 host bits. The block contains 2⁶ = 64 addresses. Reserving the network and broadcast addresses leaves 62 conventional host addresses.",
+        "source": "Unit4(CSE306) · p. 2"
+      }
+    ]
+  },
+  {
+    "course": "CSE325",
+    "title": "Operating systems laboratory",
+    "topics": [
+      {
+        "topic": "Race conditions",
+        "lesson": "A race condition occurs when the result depends on how unsynchronised operations interleave. An increment can involve a read, an addition and a write.",
+        "question": "Two threads each increment a counter initially equal to 5. How could the final result be 6?",
+        "answer": "Both read 5 before either writes. Both calculate 6 and store 6. One update is lost. Protect the complete operation with a mutex or use an atomic increment.",
+        "source": "Process synchronisation notes · p. 1"
+      },
+      {
+        "topic": "Semaphores",
+        "lesson": "A counting semaphore represents available permits. A worker acquires a permit before using a resource and releases it afterwards.",
+        "question": "Three identical printers serve five jobs. What initial semaphore count should be used, and how many jobs may wait initially?",
+        "answer": "Start with 3 permits. Three jobs can acquire one each and the remaining two wait if no job finishes first. Each completed job returns one permit.",
+        "source": "Process synchronisation notes · p. 3"
+      },
+      {
+        "topic": "Deadlocks",
+        "lesson": "Deadlock can arise when each participant holds a resource needed by another and none can proceed. A common lock order prevents a circular wait.",
+        "question": "Thread A locks X then requests Y. Thread B locks Y then requests X. What rule prevents this cycle?",
+        "answer": "Require both threads to acquire X before Y. A thread waiting for X can no longer hold Y first, which removes the circular dependency.",
+        "source": "Process synchronisation notes · p. 6"
+      }
+    ]
+  },
+  {
+    "course": "CSE403",
+    "title": "Network security and cryptography",
+    "topics": [
+      {
+        "topic": "Confidentiality",
+        "lesson": "Confidentiality limits who can read information. Access control and encryption serve different parts of that goal.",
+        "question": "An authorised lecturer uploads an exam result to a folder visible to the entire class. Which property is affected?",
+        "answer": "Confidentiality. The result could be accurate and available yet visible to the wrong people. Restrict access to the intended recipients and review who can open the folder.",
+        "source": "CSE 403-UNIT 6 · slide 2"
+      },
+      {
+        "topic": "Message integrity",
+        "lesson": "Integrity means information remains as intended. A trusted reference or an authenticated message can help verify it.",
+        "question": "A grade changes from 74 to 47 during a data transfer. Which property should the receiving system check?",
+        "answer": "Integrity. Compare the received record against the authenticated original and reject a mismatch. Keeping the message private alone would not establish that it arrived unchanged.",
+        "source": "unit 4 CSE403 · p. 2"
+      },
+      {
+        "topic": "Digital signatures",
+        "lesson": "A digital signature binds a message to a signing key. Verification also depends on trusting the mapping from the public key to the signer.",
+        "question": "Which keys does a registrar use to sign a notice and a student use to verify it?",
+        "answer": "The registrar signs using the private signing key. The student verifies the notice with the registrar’s authenticated public key. The notice can still be readable by everyone.",
+        "source": "CSE403 Unit5 · p. 1"
+      }
+    ]
+  },
+  {
+    "course": "CSE408",
+    "title": "Design and analysis of algorithms",
+    "topics": [
+      {
+        "topic": "Longest common subsequence",
+        "lesson": "A subsequence keeps the order of characters but may skip some. For matching last characters, add one to the answer for both shorter prefixes. Otherwise take the better result from dropping one last character.",
+        "question": "Find a longest common subsequence of ABCD and ACBD. How do you know it is longest?",
+        "answer": "ACD appears in both strings, as does ABD. A length-four subsequence would have to equal both full strings. They differ, so the maximum length is three.",
+        "source": "Undated paper scan · 2"
+      },
+      {
+        "topic": "0/1 knapsack",
+        "lesson": "Each item can be taken once or skipped. Compare the value obtained by skipping it with its value plus the best result for the remaining capacity using earlier items.",
+        "question": "A bag holds 5 kg. The items have (weight, value) pairs (2, 6), (3, 8) and (4, 11). What is the best selection?",
+        "answer": "The first two items weigh 5 kg and give 14. The 4 kg item leaves only 1 kg, so it cannot be paired with either other item. Its value of 11 is smaller.",
+        "source": "Undated paper scan · 5"
+      },
+      {
+        "topic": "Minimum spanning trees",
+        "lesson": "Kruskal’s algorithm considers edges in order of increasing cost and skips any edge that would create a cycle.",
+        "question": "Connect A, B, C and D at minimum cost using AB(1), BC(2), AC(3), CD(4) and BD(7).",
+        "answer": "Take AB and BC. Skip AC because A and C are already connected. CD adds D. The three selected edges cost 1 + 2 + 4 = 7.",
+        "source": "Undated paper scan · 1"
+      }
+    ]
+  },
+  {
+    "course": "CSE471",
+    "title": "Computer vision",
+    "topics": [
+      {
+        "topic": "Convolution and pooling",
+        "lesson": "A convolution learns local features. Max pooling reduces spatial dimensions by retaining the largest activation in each window.",
+        "question": "Apply 2 × 2 max pooling with stride 2 to a 4 × 4 map with rows [1,2,5,3], [4,0,2,1], [3,6,0,8], [1,2,7,4].",
+        "answer": "The top-left window has maximum 4 and the top-right 5. The lower windows give 6 and 8. The output is a 2 × 2 map with rows [4,5] and [6,8].",
+        "source": "Unit II · CNNs · slide 1"
+      },
+      {
+        "topic": "Object detection",
+        "lesson": "Object detection predicts locations and labels, usually using bounding boxes. Overlap can be measured by intersection over union.",
+        "question": "Two bounding boxes each have area 60 and overlap by 20. Compute their intersection over union.",
+        "answer": "The union is 60 + 60 − 20 = 100. The intersection is 20, so IoU is 20/100 = 0.2.",
+        "source": "Object detection · slide 1"
+      },
+      {
+        "topic": "Image segmentation",
+        "lesson": "Semantic segmentation assigns a class to each pixel. Instance segmentation also identifies separate objects of the same class.",
+        "question": "Two adjacent cars appear in an image. Which task would give each car a separate pixel mask?",
+        "answer": "Instance segmentation. A semantic map could label both regions as car without distinguishing the vehicles. Separate instance masks preserve their identities.",
+        "source": "Image segmentation · slide 1"
+      }
+    ]
+  },
+  {
+    "course": "CSE472",
+    "title": "Deep learning for NLP",
+    "topics": [
+      {
+        "topic": "Word2Vec",
+        "lesson": "CBOW predicts a centre word from nearby words. Skip-gram reverses that direction and predicts nearby words from the centre word.",
+        "question": "With window size one, what training pairs does skip-gram create for the centre word “red” in “a red kite”?",
+        "answer": "The pairs are (red, a) and (red, kite). In CBOW, the context words a and kite would be used to predict red.",
+        "source": "Word2Vec presentation · p. 1"
+      },
+      {
+        "topic": "Bidirectional networks",
+        "lesson": "A bidirectional recurrent network processes the sequence in both directions and combines the two states at each token.",
+        "question": "Why might a bidirectional model label the word “bank” more accurately in “the bank of the river”?",
+        "answer": "The forward state captures the earlier words. The backward state can carry the later word “river”, which helps resolve the meaning. This requires access to the following words.",
+        "source": "Bidirectional processing · p. 1"
+      },
+      {
+        "topic": "Encoder–decoder attention",
+        "lesson": "Encoder–decoder attention computes a different weighted combination of encoder states for each output step.",
+        "question": "Why might two successive translated words use different source positions?",
+        "answer": "The decoder state changes after each generated word. This changes the alignment scores and their normalised weights, so the context vector can emphasise a different part of the input.",
+        "source": "Bahdanau and Luong attention · p. 1"
+      }
+    ]
+  },
+  {
+    "course": "CSE473",
+    "title": "Large language models and agentic AI",
+    "topics": [
+      {
+        "topic": "Self-attention",
+        "lesson": "Self-attention compares each token’s query with the available keys. Softmax turns the scaled scores into weights used to combine the value vectors.",
+        "question": "Two tokens receive attention weights 0.75 and 0.25. Their values are (4, 0) and (0, 8). What is the output before projection?",
+        "answer": "Multiply each value by its weight and add the results. The first contributes (3, 0) and the second (0, 2). The result is (3, 2).",
+        "source": "CSE473 SelfAttention DeepDive · slide 3"
+      },
+      {
+        "topic": "Pretraining objectives",
+        "lesson": "Causal pretraining predicts the next token from earlier tokens. Masked language modelling reconstructs a hidden token using the surrounding context.",
+        "question": "In “the train reached Delhi”, what context does a causal model see when predicting “reached”?",
+        "answer": "It sees the prefix “the train”. A bidirectional masked model could also use “Delhi” when asked to restore the missing word.",
+        "source": "CSE473 LEC 4 PPT DOC · p. 2"
+      },
+      {
+        "topic": "Retrieval and chunking",
+        "lesson": "Retrieval systems split long documents into passages so that each search can return the most relevant part and its source location.",
+        "question": "A definition is on page 8 and its exception starts on page 9. How can a retrieval system keep both available?",
+        "answer": "Split at section boundaries when practical, retain page metadata, and fetch a neighbouring passage when the relevant rule spans a boundary. Check that a search for the exception retrieves both parts.",
+        "source": "CSE473 LEC 12 PPT DOC · slide 3"
+      }
+    ]
+  },
+  {
+    "course": "INT251",
+    "title": "Defensive malware analysis",
+    "topics": [
+      {
+        "topic": "Malware classification",
+        "lesson": "Malware categories describe behaviour. For example, a virus depends on a host file while a worm can spread independently.",
+        "question": "A textbook describes one harmful program attached to a document and another that propagates independently. Which distinction is being illustrated?",
+        "answer": "The first illustrates a host-dependent virus and the second a worm. Classifying behaviour helps defenders decide which systems and files need investigation.",
+        "source": "INT251 Unit1 Intro and Static Analysis · p. 4"
+      },
+      {
+        "topic": "Indicators of compromise",
+        "lesson": "An indicator of compromise is an observation that may signal a security incident. Context and independent evidence matter.",
+        "question": "A monitoring alert reports an unfamiliar file on a workstation. Does that establish an infection?",
+        "answer": "No. The file could be legitimate. A defender should compare it with the approved software inventory and correlate trusted endpoint alerts and timestamps before reaching a conclusion.",
+        "source": "INT251 Unit1 Intro and Static Analysis · p. 9"
+      },
+      {
+        "topic": "Safe analysis",
+        "lesson": "Suspicious files should stay isolated from production systems. Follow the organisation’s handling and reporting process.",
+        "question": "A student receives an unexpected executable described as lecture notes. What is the appropriate response?",
+        "answer": "Leave it unopened and report it through the institution’s designated security channel. An authorised team can evaluate it in an isolated environment without exposing everyday systems.",
+        "source": "INT251 Unit1 Intro and Static Analysis · p. 11"
+      }
+    ]
+  },
+  {
+    "course": "INT253",
+    "title": "Web development with Django",
+    "topics": [
+      {
+        "topic": "Form validation",
+        "lesson": "Django checks individual fields before it checks relationships between fields. Use clean_<field>() for a single field and clean() for a rule that depends on two fields.",
+        "question": "Where should a booking form reject a departure date earlier than its arrival date?",
+        "answer": "Override the form’s clean() method, call super().clean(), and read both cleaned dates. If both exist and departure is earlier, raise ValidationError or add an error to departure. Use the cleaned values only after is_valid() succeeds.",
+        "source": "Undated paper scan · 1"
+      },
+      {
+        "topic": "Cookies and sessions",
+        "lesson": "A cookie travels with requests from the browser. With Django’s database session backend, the browser holds a session key and the server stores the session data.",
+        "question": "A visitor changes a theme setting. How could the next view recover the preference using a Django session?",
+        "answer": "Store the selected value in request.session['theme']. On the next request, read request.session.get('theme', 'light'). The session middleware uses the cookie to find the corresponding stored record.",
+        "source": "Undated paper scan · 2"
+      },
+      {
+        "topic": "Templates and inheritance",
+        "lesson": "A parent template defines the shared layout and names the blocks each child can replace.",
+        "question": "Three pages share navigation but need different body content. How can you avoid copying the navigation?",
+        "answer": "Place navigation and a content block in base.html. Put {% extends \"base.html\" %} at the start of each child template and override {% block content %} for that page.",
+        "source": "Undated paper scan · 1"
+      }
+    ]
+  },
+  {
+    "course": "INT335",
+    "title": "Design thinking",
+    "topics": [
+      {
+        "topic": "Empathy interviews",
+        "lesson": "Empathy interviews uncover behaviour and unmet needs. Asking about a recent experience often gives more useful detail than requesting an opinion about a proposed solution.",
+        "question": "Rewrite “Would you love an AI timetable?” as a neutral interview question.",
+        "answer": "Try “Tell me about the last time you planned your study week. What happened when something changed?” This lets the student describe their actual process without suggesting a preferred answer.",
+        "source": "INT335 Unit2 · p. 1"
+      },
+      {
+        "topic": "Prototyping",
+        "lesson": "A prototype tests an assumption with just enough detail to produce useful feedback. Start with the least expensive version that answers the question.",
+        "question": "You want to know whether students understand the steps for reserving a library seat. What could you test before coding?",
+        "answer": "Sketch the screens on paper, give a student a booking goal and let them choose the next screen. Note where labels or navigation cause hesitation before adding visual polish.",
+        "source": "INT335 Unit4 · p. 1"
+      },
+      {
+        "topic": "Usability testing",
+        "lesson": "A usability test gives someone a realistic task and observes what happens without coaching them through the interface.",
+        "question": "How would you test whether students can find a past paper by course code?",
+        "answer": "Ask participants to find a specified paper without naming a button. Record completion, time, errors and requests for help. Ask what they expected at confusing steps.",
+        "source": "INT335 Unit5 · p. 1"
+      }
+    ]
+  },
+  {
+    "course": "INT411",
+    "title": "Software project management",
+    "topics": [
+      {
+        "topic": "Earned value",
+        "lesson": "Earned value measures budgeted work completed. Cost variance is earned value minus actual cost. Schedule variance is earned value minus planned value.",
+        "question": "A project has EV ₹60,000, AC ₹70,000 and PV ₹65,000. Compute both variances and interpret them.",
+        "answer": "CV = ₹60,000 − ₹70,000 = −₹10,000. SV = ₹60,000 − ₹65,000 = −₹5,000. The project is over budget for the work completed and behind plan in earned-value terms.",
+        "source": "Undated paper scan · 1"
+      },
+      {
+        "topic": "Critical path",
+        "lesson": "The critical path is the longest duration path through the project’s dependency network under the stated assumptions.",
+        "question": "A takes 2 days. B and C start after A and take 5 and 3 days respectively. D takes 1 day after both. Find the critical path.",
+        "answer": "A → B → D takes 8 days. A → C → D takes 6 days. D waits for the longer branch, so the earliest finish is day 8 and C has 2 days of float.",
+        "source": "INT411 All Questions and Answers · slide 21"
+      },
+      {
+        "topic": "Function points",
+        "lesson": "Function points estimate functional size by weighting user-visible inputs, outputs, enquiries and logical data groups.",
+        "question": "Assume each of 4 inputs has weight 3 and each of 3 outputs has weight 5. There are no other components. Find the unadjusted total.",
+        "answer": "Inputs contribute 4 × 3 = 12. Outputs contribute 3 × 5 = 15. The total is 27 unadjusted function points. Estimating effort would also require productivity data.",
+        "source": "Undated paper scan · 2"
+      }
+    ]
+  },
+  {
+    "course": "MEC136",
+    "title": "Engineering graphics and digital fabrication",
+    "topics": [
+      {
+        "topic": "Drawing scales",
+        "lesson": "A drawing scale compares a length on the drawing with the actual length in the same units.",
+        "question": "A beam is 4.5 m long. How long should it appear on a drawing at 1:50 scale?",
+        "answer": "Convert 4.5 m to 4,500 mm. Divide by 50 to obtain a drawing length of 90 mm. The dimension annotation still represents the actual size.",
+        "source": "Engineering graphics syllabus · p. 1"
+      },
+      {
+        "topic": "Orthographic projection",
+        "lesson": "Orthographic views show an object along perpendicular lines of sight. Front, top and side views each show two dimensions.",
+        "question": "A block is 80 mm wide, 50 mm deep and 30 mm high. Give the dimensions visible in the three principal views.",
+        "answer": "The front shows 80 × 30 mm, the top 80 × 50 mm, and the side 50 × 30 mm. Align corresponding widths, depths and heights across views.",
+        "source": "Engineering graphics syllabus · p. 1"
+      },
+      {
+        "topic": "AutoCAD drawing aids",
+        "lesson": "Object snaps select geometric points such as endpoints and midpoints. Ortho mode restricts the cursor direction along the current axes.",
+        "question": "Which drawing aids help start at an existing line’s midpoint and draw a horizontal segment?",
+        "answer": "Choose the Midpoint object snap for the start. Enable Ortho mode, move horizontally and enter the length. The snap sets the position while Ortho constrains the direction.",
+        "source": "Engineering graphics syllabus · p. 1"
+      }
+    ]
+  },
+  {
+    "course": "MTH165",
+    "title": "Mathematics for engineers",
+    "topics": [
+      {
+        "topic": "Differentiation",
+        "lesson": "When both factors depend on x, the product rule differentiates one factor at a time and adds the two terms.",
+        "question": "Differentiate f(x) = x² ln x for x > 0.",
+        "answer": "The first term is 2x ln x. The second is x² times 1/x, which equals x. Therefore f′(x) = 2x ln x + x.",
+        "source": "Undated paper scan · 7"
+      },
+      {
+        "topic": "Multiple integrals",
+        "lesson": "To change the order of a double integral, sketch the region and describe the same points using the other variable as the outer limit.",
+        "question": "The region is 0 ≤ x ≤ 1 and 0 ≤ y ≤ x. Give bounds with y first as the outer variable and find the area.",
+        "answer": "The new bounds are 0 ≤ y ≤ 1 and y ≤ x ≤ 1. The inner integral of 1 over x gives 1 − y. Integrating from 0 to 1 gives 1/2.",
+        "source": "Undated paper scan · 9"
+      },
+      {
+        "topic": "Eigenvalues",
+        "lesson": "For a triangular matrix the characteristic polynomial factors into the diagonal entries minus the eigenvalue variable, up to an overall sign.",
+        "question": "Find the eigenvalues of the matrix with first row (3, 7) and second row (0, −2).",
+        "answer": "The determinant of A − λI is (3 − λ)(−2 − λ). The roots are 3 and −2. The off-diagonal 7 does not change these eigenvalues.",
+        "source": "Practice paper · 1"
+      }
+    ]
+  },
+  {
+    "course": "MTH166",
+    "title": "Differential equations",
+    "topics": [
+      {
+        "topic": "Exact equations",
+        "lesson": "For M dx + N dy = 0, compare the partial derivative of M with respect to y with that of N with respect to x.",
+        "question": "Solve (2xy + 3) dx + x² dy = 0.",
+        "answer": "Both partial derivatives are 2x. Integrating 2xy + 3 with respect to x gives x²y + 3x + g(y). Its y derivative must be x², so g is constant. The solution is x²y + 3x = C.",
+        "source": "Unit 1 notes · p. 1"
+      },
+      {
+        "topic": "Cauchy–Euler equations",
+        "lesson": "When each derivative is multiplied by the matching power of x, trying y = xʳ reduces the equation to a polynomial in r.",
+        "question": "Solve x²y″ − 2xy′ + 2y = 0 for x > 0.",
+        "answer": "Substitution gives r(r − 1) − 2r + 2 = 0. The roots of (r − 1)(r − 2) are 1 and 2. Hence y = C₁x + C₂x².",
+        "source": "Cauchy–Euler exercises · p. 1"
+      },
+      {
+        "topic": "Variation of parameters",
+        "lesson": "For a second-order linear equation in standard form, vary the coefficients of two independent homogeneous solutions to find a particular solution.",
+        "question": "Use variation of parameters to find a particular solution of y″ + y = 1.",
+        "answer": "Choose cos x and sin x. Their Wronskian is 1. The coefficient derivatives are −sin x and cos x. Integrating gives cos x and sin x, so the particular solution is cos²x + sin²x = 1.",
+        "source": "Variation of parameters exercises · p. 1"
+      }
+    ]
+  },
+  {
+    "course": "MTH401",
+    "title": "Discrete mathematics",
+    "topics": [
+      {
+        "topic": "Planar graphs",
+        "lesson": "A planar graph can be drawn with no crossing edges except at shared endpoints. For a connected planar drawing, V − E + F = 2, counting the exterior face.",
+        "question": "A connected planar drawing has 6 vertices and 9 edges. How many faces does it have?",
+        "answer": "Rearrange Euler’s formula to F = 2 − V + E. This gives 2 − 6 + 9 = 5 faces, including the outside region.",
+        "source": "Undated end-term paper 1 · p. 3"
+      },
+      {
+        "topic": "Hasse diagrams",
+        "lesson": "In a Hasse diagram, draw only the immediate steps of a partial order. Leave out loops and edges implied by transitivity.",
+        "question": "Draw the cover relations on {1, 2, 3, 6} ordered by divisibility.",
+        "answer": "Put 1 at the bottom, 2 and 3 above it, and 6 at the top. Draw 1–2, 1–3, 2–6 and 3–6. The direct 1–6 edge is implied by an intermediate element.",
+        "source": "Undated end-term paper 1 · p. 4"
+      },
+      {
+        "topic": "Spanning trees",
+        "lesson": "A spanning tree includes every vertex, is connected, and contains no cycle. A tree on n vertices has n − 1 edges.",
+        "question": "A connected graph has 9 vertices and 14 edges. How many edges must be removed to leave a spanning tree?",
+        "answer": "The tree needs 8 edges. Remove 14 − 8 = 6 edges, choosing edges on cycles so the graph stays connected.",
+        "source": "Undated end-term paper 1 · p. 4"
+      }
+    ]
+  },
+  {
+    "course": "PEA306",
+    "title": "Analytical skills II",
+    "topics": [
+      {
+        "topic": "Time and work",
+        "lesson": "Convert each completion time into a fraction of the job per hour. Add the rates for people working together.",
+        "question": "A finishes a job in 6 hours and B in 12 hours. How long do they need together at constant rates?",
+        "answer": "Their combined rate is 1/6 + 1/12 = 1/4 of the job per hour. The full job takes 4 hours.",
+        "source": "ETE Sample Paper · p. 1"
+      },
+      {
+        "topic": "Train speeds",
+        "lesson": "To clear a platform, a train travels its own length plus the platform length. Convert km/h to m/s by multiplying by 5/18.",
+        "question": "A 150 m train passes a 250 m platform at 72 km/h. How long does it take to clear the platform?",
+        "answer": "The speed is 20 m/s. The train must cover 400 m from the moment its front reaches the platform until its rear leaves. Time = 400/20 = 20 seconds.",
+        "source": "ETE Sample Paper · p. 2"
+      },
+      {
+        "topic": "Syllogisms",
+        "lesson": "A conclusion follows only when it holds in every arrangement satisfying the premises. Try drawing overlapping sets to test a claim.",
+        "question": "All painters are artists. Some artists are singers. Must some painters be singers?",
+        "answer": "No. The singers could all lie in the part of the artist set outside the painter set. This arrangement satisfies both premises and disproves the proposed necessity.",
+        "source": "Syllabus-PEA306 · p. 1"
+      }
+    ]
+  },
+  {
+    "course": "PEA308",
+    "title": "Advanced analytical skills II",
+    "topics": [
+      {
+        "topic": "Pipes and tanks",
+        "lesson": "Treat filling as a positive rate and draining as a negative rate. Express both in tanks per hour before combining them.",
+        "question": "A pipe fills a tank in 4 hours. A drain empties it in 12 hours. Starting empty, how long will filling take with both open?",
+        "answer": "The net rate is 1/4 − 1/12 = 1/6 of the tank per hour. It takes 6 hours at constant rates.",
+        "source": "MTT Sample paper · p. 2"
+      },
+      {
+        "topic": "Surface area and volume",
+        "lesson": "Scaling all lengths by k multiplies surface area by k² and volume by k³.",
+        "question": "A cube’s side grows from 3 cm to 6 cm. How do its surface area and volume change?",
+        "answer": "The scale factor is 2. Area rises from 54 to 216 cm², a factor of 4. Volume rises from 27 to 216 cm³, a factor of 8.",
+        "source": "PEA308 Syllabus · p. 1"
+      },
+      {
+        "topic": "Ranking problems",
+        "lesson": "A person counted from both ends appears in both ranks. Subtract one to avoid counting that person twice.",
+        "question": "Riya is 8th from the left and 13th from the right. How many people are in the line?",
+        "answer": "There are 7 people to her left, 12 to her right and Riya herself. The total is 8 + 13 − 1 = 20.",
+        "source": "PEA308 Syllabus · p. 1"
+      }
+    ]
+  }
+]

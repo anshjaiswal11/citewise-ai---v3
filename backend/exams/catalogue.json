@@ -1,0 +1,728 @@
+[
+  {
+    "university": "Lovely Professional University",
+    "course": "CSE205",
+    "exam": "End term",
+    "sessions": [
+      "undated"
+    ],
+    "decay": null,
+    "test": null,
+    "topics": [
+      {
+        "id": "heaps",
+        "topic": "Binary heaps",
+        "questions": [
+          "Insert 6, 10, 3, 12 and 8 into a max heap. Show the array after removing the largest element.",
+          "How would you find the three largest elements of a stream using a min heap? Analyse time and space."
+        ],
+        "evidence": [
+          {
+            "session": "undated",
+            "source": "https://github.com/sauravhathi/lpu-cse/blob/37a0183af3741d9755eb06f4367eff232e26206b/Subjects/CSE205%20-%20DATA%20STRUCTURES%20AND%20ALGORITHMS/CSE205%20End%20Term%20Question%20Paper.pdf",
+            "page": 3
+          }
+        ]
+      },
+      {
+        "id": "trees",
+        "topic": "Binary trees",
+        "questions": [
+          "A full binary tree has 13 internal nodes. How many leaves must it have? Justify your answer.",
+          "Insert 18, 10, 24, 6, 15 and 21 into an empty binary search tree. Draw the result after deleting 18."
+        ],
+        "evidence": [
+          {
+            "session": "undated",
+            "source": "https://github.com/sauravhathi/lpu-cse/blob/37a0183af3741d9755eb06f4367eff232e26206b/Subjects/CSE205%20-%20DATA%20STRUCTURES%20AND%20ALGORITHMS/CSE205%20End%20Term%20Question%20Paper.pdf",
+            "page": 3
+          }
+        ]
+      },
+      {
+        "id": "complexity",
+        "topic": "Complexity analysis",
+        "questions": [
+          "A loop doubles i from 1 until i reaches n. How many iterations does it take? Give a tight asymptotic bound.",
+          "Compare the extra space used by iterative and recursive binary search. Account for the call stack."
+        ],
+        "evidence": [
+          {
+            "session": "undated",
+            "source": "https://github.com/sauravhathi/lpu-cse/blob/37a0183af3741d9755eb06f4367eff232e26206b/Subjects/CSE205%20-%20DATA%20STRUCTURES%20AND%20ALGORITHMS/CSE205%20End%20Term%20Question%20Paper.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "expression",
+        "topic": "Expression conversion",
+        "questions": [
+          "Convert A + B * (C - D) to postfix. Show the operator stack after each token.",
+          "Evaluate the postfix expression 8 3 2 * + 7 - using a stack. Record every intermediate value."
+        ],
+        "evidence": [
+          {
+            "session": "undated",
+            "source": "https://github.com/sauravhathi/lpu-cse/blob/37a0183af3741d9755eb06f4367eff232e26206b/Subjects/CSE205%20-%20DATA%20STRUCTURES%20AND%20ALGORITHMS/CSE205%20End%20Term%20Question%20Paper.pdf",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "graphs",
+        "topic": "Graph traversal and representation",
+        "questions": [
+          "For edges A–B, A–C, B–D, C–E, list the BFS and DFS orders from A. Visit neighbours alphabetically.",
+          "Represent an undirected path with five vertices as both a matrix and a list. How does memory use change as the path grows?"
+        ],
+        "evidence": [
+          {
+            "session": "undated",
+            "source": "https://github.com/sauravhathi/lpu-cse/blob/37a0183af3741d9755eb06f4367eff232e26206b/Subjects/CSE205%20-%20DATA%20STRUCTURES%20AND%20ALGORITHMS/CSE205%20End%20Term%20Question%20Paper.pdf",
+            "page": 3
+          }
+        ]
+      },
+      {
+        "id": "hashing",
+        "topic": "Hash tables",
+        "questions": [
+          "Insert 10, 17, 24 and 9 into a table of size 7 using h(k) = k mod 7 and linear probing. Which slots are occupied?",
+          "Contrast chaining with linear probing. What happens to lookup cost when the load factor rises?"
+        ],
+        "evidence": [
+          {
+            "session": "undated",
+            "source": "https://github.com/sauravhathi/lpu-cse/blob/37a0183af3741d9755eb06f4367eff232e26206b/Subjects/CSE205%20-%20DATA%20STRUCTURES%20AND%20ALGORITHMS/CSE205%20End%20Term%20Question%20Paper.pdf",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "id": "lists",
+        "topic": "Linked lists",
+        "questions": [
+          "How would you reverse a singly linked list in place? Show how the pointers change for A → B → C.",
+          "Write pseudocode to delete a node from a doubly linked list. Include the cases where the node is first or last."
+        ],
+        "evidence": [
+          {
+            "session": "undated",
+            "source": "https://github.com/sauravhathi/lpu-cse/blob/37a0183af3741d9755eb06f4367eff232e26206b/Subjects/CSE205%20-%20DATA%20STRUCTURES%20AND%20ALGORITHMS/CSE205%20End%20Term%20Question%20Paper.pdf",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "queues",
+        "topic": "Queues",
+        "questions": [
+          "A circular queue uses five array slots. Enqueue 1 to 5, dequeue twice, then enqueue 6 and 7. Show the final array and front index.",
+          "How can two stacks implement a FIFO queue? Explain the amortized cost of removing one element."
+        ],
+        "evidence": [
+          {
+            "session": "undated",
+            "source": "https://github.com/sauravhathi/lpu-cse/blob/37a0183af3741d9755eb06f4367eff232e26206b/Subjects/CSE205%20-%20DATA%20STRUCTURES%20AND%20ALGORITHMS/CSE205%20End%20Term%20Question%20Paper.pdf",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "sort",
+        "topic": "Sorting",
+        "questions": [
+          "Trace insertion sort on [9, 2, 6, 1, 5]. How many shifts occur in each pass?",
+          "Show each pass of bubble sort on [7, 3, 8, 1]. When could the algorithm stop early?"
+        ],
+        "evidence": [
+          {
+            "session": "undated",
+            "source": "https://github.com/sauravhathi/lpu-cse/blob/37a0183af3741d9755eb06f4367eff232e26206b/Subjects/CSE205%20-%20DATA%20STRUCTURES%20AND%20ALGORITHMS/CSE205%20End%20Term%20Question%20Paper.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "stacks",
+        "topic": "Stacks",
+        "questions": [
+          "Trace push(4), push(7), pop(), push(2), pop() on an empty stack. What remains and what values were returned?",
+          "Design a stack that returns its current minimum in constant time. How do you handle duplicate minima?"
+        ],
+        "evidence": [
+          {
+            "session": "undated",
+            "source": "https://github.com/sauravhathi/lpu-cse/blob/37a0183af3741d9755eb06f4367eff232e26206b/Subjects/CSE205%20-%20DATA%20STRUCTURES%20AND%20ALGORITHMS/CSE205%20End%20Term%20Question%20Paper.pdf",
+            "page": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "university": "Lovely Professional University",
+    "course": "INT306",
+    "exam": "End term",
+    "sessions": [
+      "undated"
+    ],
+    "decay": null,
+    "test": null,
+    "topics": [
+      {
+        "id": "indexing",
+        "topic": "Database indexing",
+        "questions": [
+          "A student table is filtered by course and sorted by enrolment date. Which composite index would you try first and why?"
+        ],
+        "evidence": [
+          {
+            "session": "undated",
+            "source": "https://github.com/sauravhathi/lpu-cse/blob/37a0183af3741d9755eb06f4367eff232e26206b/Subjects/INT306%20-%20DATABASE%20MANAGEMENT%20SYSTEMS/INT306%20Database%20Management%20System%20Question%20Paper.pdf",
+            "page": 3
+          }
+        ]
+      },
+      {
+        "id": "cursors",
+        "topic": "PL/SQL cursors",
+        "questions": [
+          "Design an explicit cursor that lists employees earning more than their department average. When should you close it?"
+        ],
+        "evidence": [
+          {
+            "session": "undated",
+            "source": "https://github.com/sauravhathi/lpu-cse/blob/37a0183af3741d9755eb06f4367eff232e26206b/Subjects/INT306%20-%20DATABASE%20MANAGEMENT%20SYSTEMS/INT306%20Database%20Management%20System%20Question%20Paper.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "exceptions",
+        "topic": "PL/SQL exceptions",
+        "questions": [
+          "How should a SELECT INTO block handle zero matches and multiple matches differently? Sketch the exception handlers."
+        ],
+        "evidence": [
+          {
+            "session": "undated",
+            "source": "https://github.com/sauravhathi/lpu-cse/blob/37a0183af3741d9755eb06f4367eff232e26206b/Subjects/INT306%20-%20DATABASE%20MANAGEMENT%20SYSTEMS/INT306%20Database%20Management%20System%20Question%20Paper.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "routines",
+        "topic": "Stored procedures and functions",
+        "questions": [
+          "Compare a procedure with an OUT parameter and a function returning a number. Give one use case for each."
+        ],
+        "evidence": [
+          {
+            "session": "undated",
+            "source": "https://github.com/sauravhathi/lpu-cse/blob/37a0183af3741d9755eb06f4367eff232e26206b/Subjects/INT306%20-%20DATABASE%20MANAGEMENT%20SYSTEMS/INT306%20Database%20Management%20System%20Question%20Paper.pdf",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "transactions",
+        "topic": "Transactions",
+        "questions": [
+          "A bank transfer fails after debiting one account. How would you use a transaction to restore a consistent balance?"
+        ],
+        "evidence": [
+          {
+            "session": "undated",
+            "source": "https://github.com/sauravhathi/lpu-cse/blob/37a0183af3741d9755eb06f4367eff232e26206b/Subjects/INT306%20-%20DATABASE%20MANAGEMENT%20SYSTEMS/INT306%20Database%20Management%20System%20Question%20Paper.pdf",
+            "page": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "university": "Indira Gandhi National Open University",
+    "course": "MCS-021",
+    "exam": "Term end",
+    "sessions": [
+      "2020-06",
+      "2020-12",
+      "2021-06",
+      "2021-12",
+      "2022-06",
+      "2023-06"
+    ],
+    "decay": 1.0,
+    "test": {
+      "session": "2023-06",
+      "matches": 3,
+      "count": 3,
+      "baseline": 3
+    },
+    "topics": [
+      {
+        "id": "balanced",
+        "topic": "Balanced trees",
+        "questions": [
+          "Insert 30, 10 and 20 into an empty AVL tree. Identify the imbalance and show both rotations.",
+          "Explain the red-black tree rules. How do these rules bound the length of a search path?"
+        ],
+        "evidence": [
+          {
+            "session": "2023-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/SOCIS/BCA/MCS-021.pdf",
+            "page": 2
+          },
+          {
+            "session": "2022-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202022/SOCIS/MCA2005-2020/MCS-21.pdf",
+            "page": 2
+          },
+          {
+            "session": "2021-12",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202021/SOCIS/PGDCA%20ADCA%20MCA/MCS-21.pdf",
+            "page": 3
+          },
+          {
+            "session": "2021-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202021/SOCIS/PGDCA%20ADCA%20MCA/MCS-021.pdf",
+            "page": 1
+          },
+          {
+            "session": "2020-12",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202020/SOCIS/PGDCA%20ADCA%20MCA/MCS-21.pdf",
+            "page": 3
+          },
+          {
+            "session": "2020-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202020/SOCIS/PGDCA.ADCA.MCA/MCS-021.PDF",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "complexity",
+        "topic": "Complexity analysis",
+        "questions": [
+          "A loop doubles i from 1 until i reaches n. How many iterations does it take? Give a tight asymptotic bound.",
+          "Compare the extra space used by iterative and recursive binary search. Account for the call stack."
+        ],
+        "evidence": [
+          {
+            "session": "2023-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/SOCIS/BCA/MCS-021.pdf",
+            "page": 1
+          },
+          {
+            "session": "2022-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202022/SOCIS/MCA2005-2020/MCS-21.pdf",
+            "page": 1
+          },
+          {
+            "session": "2021-12",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202021/SOCIS/PGDCA%20ADCA%20MCA/MCS-21.pdf",
+            "page": 3
+          },
+          {
+            "session": "2021-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202021/SOCIS/PGDCA%20ADCA%20MCA/MCS-021.pdf",
+            "page": 1
+          },
+          {
+            "session": "2020-12",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202020/SOCIS/PGDCA%20ADCA%20MCA/MCS-21.pdf",
+            "page": 1
+          },
+          {
+            "session": "2020-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202020/SOCIS/PGDCA.ADCA.MCA/MCS-021.PDF",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "lists",
+        "topic": "Linked lists",
+        "questions": [
+          "How would you reverse a singly linked list in place? Show how the pointers change for A → B → C.",
+          "Write pseudocode to delete a node from a doubly linked list. Include the cases where the node is first or last."
+        ],
+        "evidence": [
+          {
+            "session": "2023-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/SOCIS/BCA/MCS-021.pdf",
+            "page": 2
+          },
+          {
+            "session": "2022-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202022/SOCIS/MCA2005-2020/MCS-21.pdf",
+            "page": 2
+          },
+          {
+            "session": "2021-12",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202021/SOCIS/PGDCA%20ADCA%20MCA/MCS-21.pdf",
+            "page": 2
+          },
+          {
+            "session": "2021-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202021/SOCIS/PGDCA%20ADCA%20MCA/MCS-021.pdf",
+            "page": 2
+          },
+          {
+            "session": "2020-12",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202020/SOCIS/PGDCA%20ADCA%20MCA/MCS-21.pdf",
+            "page": 2
+          },
+          {
+            "session": "2020-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202020/SOCIS/PGDCA.ADCA.MCA/MCS-021.PDF",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "sort",
+        "topic": "Sorting",
+        "questions": [
+          "Trace insertion sort on [9, 2, 6, 1, 5]. How many shifts occur in each pass?",
+          "Show each pass of bubble sort on [7, 3, 8, 1]. When could the algorithm stop early?"
+        ],
+        "evidence": [
+          {
+            "session": "2023-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/SOCIS/BCA/MCS-021.pdf",
+            "page": 2
+          },
+          {
+            "session": "2022-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202022/SOCIS/MCA2005-2020/MCS-21.pdf",
+            "page": 3
+          },
+          {
+            "session": "2021-12",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202021/SOCIS/PGDCA%20ADCA%20MCA/MCS-21.pdf",
+            "page": 3
+          },
+          {
+            "session": "2021-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202021/SOCIS/PGDCA%20ADCA%20MCA/MCS-021.pdf",
+            "page": 2
+          },
+          {
+            "session": "2020-12",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202020/SOCIS/PGDCA%20ADCA%20MCA/MCS-21.pdf",
+            "page": 1
+          },
+          {
+            "session": "2020-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202020/SOCIS/PGDCA.ADCA.MCA/MCS-021.PDF",
+            "page": 3
+          }
+        ]
+      },
+      {
+        "id": "files",
+        "topic": "File organisation",
+        "questions": [
+          "A library needs both ISBN lookups and ordered reports. Compare sequential and indexed sequential storage for this workload.",
+          "Describe direct file access using a record key. What happens if two keys map to the same location?"
+        ],
+        "evidence": [
+          {
+            "session": "2023-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/SOCIS/BCA/MCS-021.pdf",
+            "page": 2
+          },
+          {
+            "session": "2022-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202022/SOCIS/MCA2005-2020/MCS-21.pdf",
+            "page": 2
+          },
+          {
+            "session": "2021-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202021/SOCIS/PGDCA%20ADCA%20MCA/MCS-021.pdf",
+            "page": 2
+          },
+          {
+            "session": "2020-12",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202020/SOCIS/PGDCA%20ADCA%20MCA/MCS-21.pdf",
+            "page": 3
+          },
+          {
+            "session": "2020-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202020/SOCIS/PGDCA.ADCA.MCA/MCS-021.PDF",
+            "page": 3
+          }
+        ]
+      },
+      {
+        "id": "queues",
+        "topic": "Queues",
+        "questions": [
+          "A circular queue uses five array slots. Enqueue 1 to 5, dequeue twice, then enqueue 6 and 7. Show the final array and front index.",
+          "How can two stacks implement a FIFO queue? Explain the amortized cost of removing one element."
+        ],
+        "evidence": [
+          {
+            "session": "2022-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202022/SOCIS/MCA2005-2020/MCS-21.pdf",
+            "page": 2
+          },
+          {
+            "session": "2021-12",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202021/SOCIS/PGDCA%20ADCA%20MCA/MCS-21.pdf",
+            "page": 3
+          },
+          {
+            "session": "2021-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202021/SOCIS/PGDCA%20ADCA%20MCA/MCS-021.pdf",
+            "page": 1
+          },
+          {
+            "session": "2020-12",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202020/SOCIS/PGDCA%20ADCA%20MCA/MCS-21.pdf",
+            "page": 1
+          },
+          {
+            "session": "2020-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202020/SOCIS/PGDCA.ADCA.MCA/MCS-021.PDF",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "id": "spanning",
+        "topic": "Minimum spanning trees",
+        "questions": [
+          "Use Kruskal’s algorithm on edges AB(2), BC(1), AC(4), CD(3), BD(5). Which edges are selected and what is the cost?",
+          "How does Prim’s algorithm choose the next edge? Illustrate with a triangle whose edge weights are 2, 3 and 7."
+        ],
+        "evidence": [
+          {
+            "session": "2023-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/SOCIS/BCA/MCS-021.pdf",
+            "page": 3
+          },
+          {
+            "session": "2022-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202022/SOCIS/MCA2005-2020/MCS-21.pdf",
+            "page": 1
+          },
+          {
+            "session": "2021-12",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202021/SOCIS/PGDCA%20ADCA%20MCA/MCS-21.pdf",
+            "page": 2
+          },
+          {
+            "session": "2021-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202021/SOCIS/PGDCA%20ADCA%20MCA/MCS-021.pdf",
+            "page": 1
+          },
+          {
+            "session": "2020-12",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202020/SOCIS/PGDCA%20ADCA%20MCA/MCS-21.pdf",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "stacks",
+        "topic": "Stacks",
+        "questions": [
+          "Trace push(4), push(7), pop(), push(2), pop() on an empty stack. What remains and what values were returned?",
+          "Design a stack that returns its current minimum in constant time. How do you handle duplicate minima?"
+        ],
+        "evidence": [
+          {
+            "session": "2023-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/SOCIS/BCA/MCS-021.pdf",
+            "page": 3
+          },
+          {
+            "session": "2022-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202022/SOCIS/MCA2005-2020/MCS-21.pdf",
+            "page": 2
+          },
+          {
+            "session": "2021-12",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202021/SOCIS/PGDCA%20ADCA%20MCA/MCS-21.pdf",
+            "page": 1
+          },
+          {
+            "session": "2021-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202021/SOCIS/PGDCA%20ADCA%20MCA/MCS-021.pdf",
+            "page": 1
+          },
+          {
+            "session": "2020-12",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202020/SOCIS/PGDCA%20ADCA%20MCA/MCS-21.pdf",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "traversal",
+        "topic": "Tree traversal",
+        "questions": [
+          "A tree has preorder M, F, B, H, T and inorder B, F, H, M, T. Reconstruct the tree and list its postorder.",
+          "Write an iterative inorder traversal using a stack. What is its worst-case extra space on a skewed tree?"
+        ],
+        "evidence": [
+          {
+            "session": "2023-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/SOCIS/BCA/MCS-021.pdf",
+            "page": 2
+          },
+          {
+            "session": "2022-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202022/SOCIS/MCA2005-2020/MCS-21.pdf",
+            "page": 2
+          },
+          {
+            "session": "2021-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202021/SOCIS/PGDCA%20ADCA%20MCA/MCS-021.pdf",
+            "page": 2
+          },
+          {
+            "session": "2020-12",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202020/SOCIS/PGDCA%20ADCA%20MCA/MCS-21.pdf",
+            "page": 2
+          },
+          {
+            "session": "2020-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202020/SOCIS/PGDCA.ADCA.MCA/MCS-021.PDF",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "graphs",
+        "topic": "Graph traversal and representation",
+        "questions": [
+          "For edges A–B, A–C, B–D, C–E, list the BFS and DFS orders from A. Visit neighbours alphabetically.",
+          "Represent an undirected path with five vertices as both a matrix and a list. How does memory use change as the path grows?"
+        ],
+        "evidence": [
+          {
+            "session": "2022-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202022/SOCIS/MCA2005-2020/MCS-21.pdf",
+            "page": 2
+          },
+          {
+            "session": "2021-12",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202021/SOCIS/PGDCA%20ADCA%20MCA/MCS-21.pdf",
+            "page": 2
+          },
+          {
+            "session": "2021-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202021/SOCIS/PGDCA%20ADCA%20MCA/MCS-021.pdf",
+            "page": 2
+          },
+          {
+            "session": "2020-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202020/SOCIS/PGDCA.ADCA.MCA/MCS-021.PDF",
+            "page": 3
+          }
+        ]
+      },
+      {
+        "id": "search",
+        "topic": "Searching",
+        "questions": [
+          "Trace binary search for 16 in [2, 5, 9, 12, 16, 22, 30]. Show how the bounds change.",
+          "When would a linear scan beat sorting an array before a single search? Compare the total work."
+        ],
+        "evidence": [
+          {
+            "session": "2023-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/SOCIS/BCA/MCS-021.pdf",
+            "page": 2
+          },
+          {
+            "session": "2021-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202021/SOCIS/PGDCA%20ADCA%20MCA/MCS-021.pdf",
+            "page": 2
+          },
+          {
+            "session": "2020-12",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202020/SOCIS/PGDCA%20ADCA%20MCA/MCS-21.pdf",
+            "page": 1
+          },
+          {
+            "session": "2020-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202020/SOCIS/PGDCA.ADCA.MCA/MCS-021.PDF",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "sparse",
+        "topic": "Sparse matrices",
+        "questions": [
+          "A 4 by 5 matrix contains only two nonzero entries, 8 at (1,3) and 5 at (3,2). Give its triplet representation using zero-based indexing.",
+          "How would you transpose a sparse matrix stored as triplets without building a dense matrix?"
+        ],
+        "evidence": [
+          {
+            "session": "2023-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202023/SOCIS/BCA/MCS-021.pdf",
+            "page": 1
+          },
+          {
+            "session": "2022-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202022/SOCIS/MCA2005-2020/MCS-21.pdf",
+            "page": 3
+          },
+          {
+            "session": "2021-12",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202021/SOCIS/PGDCA%20ADCA%20MCA/MCS-21.pdf",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "expression",
+        "topic": "Expression conversion",
+        "questions": [
+          "Convert A + B * (C - D) to postfix. Show the operator stack after each token.",
+          "Evaluate the postfix expression 8 3 2 * + 7 - using a stack. Record every intermediate value."
+        ],
+        "evidence": [
+          {
+            "session": "2021-12",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202021/SOCIS/PGDCA%20ADCA%20MCA/MCS-21.pdf",
+            "page": 1
+          },
+          {
+            "session": "2020-12",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20December%202020/SOCIS/PGDCA%20ADCA%20MCA/MCS-21.pdf",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "hashing",
+        "topic": "Hash tables",
+        "questions": [
+          "Insert 10, 17, 24 and 9 into a table of size 7 using h(k) = k mod 7 and linear probing. Which slots are occupied?",
+          "Contrast chaining with linear probing. What happens to lookup cost when the load factor rises?"
+        ],
+        "evidence": [
+          {
+            "session": "2022-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202022/SOCIS/MCA2005-2020/MCS-21.pdf",
+            "page": 3
+          },
+          {
+            "session": "2020-06",
+            "source": "https://webservices.ignou.ac.in/Pre-Question/Question%20Paper%20June%202020/SOCIS/PGDCA.ADCA.MCA/MCS-021.PDF",
+            "page": 3
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+id,keywords
+complexity,complexity|big o|asymptotic
+sort,sort|sorting|quicksort|mergesort
+lists,linked list|linked lists|linked-list
+stacks,stack|stacks
+queues,queue|queues|dequeue|enqueue
+expression,infix|postfix|prefix expression
+trees,binary tree|binary search tree|binary trees
+graphs,bfs|dfs|breadth first|depth first|adjacency
+heaps,heap|heaps
+hashing,hashing|hash table|hash function
+search,binary search|linear search
+balanced,avl|red-black|splay tree
+traversal,preorder|postorder|inorder|in-order|post-order|pre-order
+files,file organisation|file organization
+spanning,spanning tree|kruskal
+sparse,sparse matrix|sparse matrices
+cursors,cursor|cursors
+transactions,transaction|rollback|commit
+exceptions,exception|exceptions|no_data_found
+routines,stored procedure|stored function|procedures
+indexing,index|indexing|indexes

@@ -11,6 +11,7 @@ from contextlib import asynccontextmanager
 
 from middleware.rate_limit import limiter
 from routers import documents, study, doubt, progress
+from exams.api import router as exams_router
 from config import get_settings
 
 settings = get_settings()
@@ -75,6 +76,7 @@ app.include_router(documents.router)
 app.include_router(study.router)
 app.include_router(doubt.router)
 app.include_router(progress.router)
+app.include_router(exams_router)
 
 
 @app.get("/")

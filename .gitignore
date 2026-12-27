@@ -89,3 +89,5 @@ next-env.d.ts
 /backend/*.db
 /backend/.idea/
 /backend/.vscode/
+__pycache__/
+/backend/private/
