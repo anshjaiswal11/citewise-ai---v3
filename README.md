@@ -1,5 +1,7 @@
 # CiteWise AI — RAG Study Companion (Backend)
 
+**CiteWise notebook** is the current public workspace. Read [the retrieval, generation and deployment guide](NOTEBOOK.md) for the two stateless services, including how to index new material.
+
 **LPU study tutor** matches student questions to worked lessons across 19 courses. See the [local model and deployment guide](LPU_TUTOR.md).
 
 **Exam Trends** adds course-specific revision priorities, paper references and an offline LoRA question writer. See the [training and deployment guide](EXAM_TRENDS.md).

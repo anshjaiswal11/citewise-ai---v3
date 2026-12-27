@@ -1,5 +1,5 @@
 """Serve just the reviewed library and inference, independent of document storage."""
-from threading import Lock
+from notebook import router, lock
 import re
 
 from fastapi import FastAPI, HTTPException
@@ -11,7 +11,7 @@ from engine import COURSES, NAMES, data, search, embed
 app = FastAPI(title="CiteWise · study API", docs_url=None, redoc_url=None, openapi_url=None)
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["GET", "POST"])
 catalogue = data("catalogue.json")
-lock = Lock()
+app.include_router(router)
 
 
 @app.get("/")

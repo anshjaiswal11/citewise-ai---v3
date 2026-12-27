@@ -1,0 +1,4 @@
+{
+  "framework":"fastapi",
+  "functions":{"app.py":{"includeFiles":"llama_cpp/**","maxDuration":120}}
+}

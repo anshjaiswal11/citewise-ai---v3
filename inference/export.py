@@ -61,7 +61,7 @@ def export(adapter, out):
     out.mkdir(parents=True, exist_ok=True)
     directory = out / "assets"
     directory.mkdir(exist_ok=True)
-    for name in ("app.py", "engine.py", "requirements.txt", ".python-version", "vercel.json"):
+    for name in ("app.py", "engine.py", "notebook.py", "requirements.txt", ".python-version", "vercel.json"):
         shutil.copy(ROOT / name, out / name)
     for name in ("catalogue.json", "lessons.json"):
         shutil.copy(EXAMS / name, directory / name)
